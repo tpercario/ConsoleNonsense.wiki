@@ -16,8 +16,14 @@ Pull requests that do not follow the standard may not be accepted.
 ## Naming
 * Interface names should begin with I
 * Functions should be named so that a comment is not needed to understand what it does
+* Get, Set, and Is functions should be prefixed with Get, Set and Is respectively 
 * Class member variables and functions should start with upper case letters followed by camel case (ExampleMember)
 * Local variables should be lower starting camel case (exampleVariable)
+* Constants should be names in all uppercase with words separated by underscore (EXAMPLE_CONST)
+
+## Variables
+* Variables should be initialized or set at declaration
+* One variable declaration per line 
 
 ## Brackets
 * All ifs and loops statements must have brackets (even one liners)
@@ -25,11 +31,13 @@ Pull requests that do not follow the standard may not be accepted.
 * All brackets must follow the [Allman](https://en.wikipedia.org/wiki/Indentation_style#Allman_style) style
 
 ## Misc
-* Variables should be initialized or set at declaration
 * Functions should have one return
 * Any resources (audio files, I/O files) should be located in the Resources folder
 * All switches must have a default case
+* No dead code
+* Don't use goto
 * Add yourself to the Credits text file for recognition
+
 
 
 
