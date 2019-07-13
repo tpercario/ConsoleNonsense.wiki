@@ -11,7 +11,7 @@ Pull requests that do not follow the standard may not be accepted.
 * Each console program must be contained in its own Class Library
 * All new console programs must have their own menu class that implements the IMenu interface
 * IMenu classes should be singletons
-* New menus should use the ArrowedMenu class
+* Menus should use the ArrowedMenu class
 
 ## Naming
 * Interface names should begin with I
