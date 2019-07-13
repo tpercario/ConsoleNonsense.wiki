@@ -23,6 +23,8 @@ Pull requests that do not follow the standard may not be considered.
 ## Misc
 * Variables should initialized or set at declaration
 * Functions should have one return
+* Any resources (audio files, I/O files) should be located in the Resources folder
+* Add yourself to the Credits text file for recognition
 
 
 
