@@ -1,7 +1,7 @@
 # Coding Standard
 This page contains the basic requirements for all written code.
 
-Pull requests that do not follow the standard may not be considered.
+Pull requests that do not follow the standard may not be accepted.
 
 ## Comments
 * Each file must have header comments containing Author Name, Creation Date, and a Brief File Description
