@@ -1,4 +1,3 @@
-# Menu Documentation
 This page contains basic information about how to use the IMenu interface and the ArrowedMenu class
 
 ## ArrowedMenu
