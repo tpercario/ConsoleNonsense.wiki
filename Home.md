@@ -1,4 +1,4 @@
-Welcome to the ConsoleNonsense wiki!
+# Welcome to the ConsoleNonsense wiki!
 
-Pages you should view:
-1. All of them
+### Pages you should view:
+1. All of them <b>-------------------------------------------------------------------------><b>
