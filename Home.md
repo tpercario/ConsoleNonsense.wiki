@@ -1,3 +1,4 @@
 Welcome to the ConsoleNonsense wiki!
 
-Please view the Coding Standard before submitting a pull request.
+Pages you should view:
+1. All of them
