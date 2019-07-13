@@ -1,4 +1,3 @@
-# Coding Standard
 This page contains the basic requirements for all written code.
 
 Pull requests that do not follow the standard may not be accepted.
