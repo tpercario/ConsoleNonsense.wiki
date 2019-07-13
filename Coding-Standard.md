@@ -25,7 +25,7 @@ Pull requests that do not follow the standard may not be accepted.
 * All brackets must follow the [Allman](https://en.wikipedia.org/wiki/Indentation_style#Allman_style) style
 
 ## Misc
-* Variables should initialized or set at declaration
+* Variables should be initialized or set at declaration
 * Functions should have one return
 * Any resources (audio files, I/O files) should be located in the Resources folder
 * All switches must have a default case
