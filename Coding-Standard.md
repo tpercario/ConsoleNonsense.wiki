@@ -19,7 +19,7 @@ Pull requests that do not follow the standard may not be accepted.
 * Get, Set, and Is functions should be prefixed with Get, Set and Is respectively 
 * Class member variables and functions should start with upper case letters followed by camel case (ExampleMember)
 * Local variables should be lower starting camel case (exampleVariable)
-* Constants should be names in all uppercase with words separated by underscore (EXAMPLE_CONST)
+* Constants should be named in all uppercase with words separated by underscore (EXAMPLE_CONST)
 
 ## Variables
 * Variables should be initialized or set at declaration
