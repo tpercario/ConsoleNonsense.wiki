@@ -108,10 +108,10 @@ The default return value is null.
 Parameters:
 * (string) menuString - the string that the function will look up to associate with an IMenu object to return
 
-Example:
+Example:<br>
 `HomeMenu homeExample = (HomeMenu)MenuFactory.GetMenuFromString("Home");`<br>
 
 Each IMenu class should contain a constant string that represents the string value that is associated with that menu object in the MenuFactory. This constant string should be added to the MenuFactory switch so that it can return any newly added IMenu type.
 
-Example in HomeMenu:
+Example in HomeMenu:<br>
 `public const string HOME_MENU_STRING = "Home";`<br>
