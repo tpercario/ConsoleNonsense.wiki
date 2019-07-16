@@ -38,6 +38,7 @@ Pull requests that do not follow the standard may not be accepted.
 * No dead code
 * Don't use goto
 * The console cursor visibility should be false when returning control to the menus
+* Any Third Party Libraries should be reference in the Credits 
 * Add yourself to the Credits text file for recognition
 
 
