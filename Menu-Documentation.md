@@ -19,7 +19,8 @@ Example:<br>
            public void Load(string headerOrFooter, bool useAsHeader, param string[] menuItems)
 
 This function is used to load a new menu into the ArrowedMenu class.
-Parameters
+
+Parameters:
 * (string) header - Text that appears above the menu options, use "" for no header
 * (string) footer - Text that appears below the menu options, use "" for no footer
 * (string) headerOrFooter - Uses the bool param to use this string as a header or footer
@@ -44,6 +45,7 @@ Example:<br>
            public IMenu GetNextMenu(out string chosenString)
 
 This function is used to get the next menu from the user.
+
 Parameters:
 * (out string) chosenString - The raw string of the option that is chosen will be put into this out string
 
@@ -102,6 +104,7 @@ The menu  factory is used by the ArrowedMenu class for getting correct IMenu obj
 
 This function returns the corresponding menu with the given string.
 The default return value is null.
+
 Parameters:
 * (string) menuString - the string that the function will look up to associate with an IMenu object to return
 
