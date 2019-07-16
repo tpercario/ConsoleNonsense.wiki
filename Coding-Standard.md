@@ -27,7 +27,7 @@ Pull requests that do not follow the standard may not be accepted.
 * One variable declaration per line 
 
 ## Brackets
-* All ifs and loops statements must have brackets (even one liners)
+* All if and loop statements must have brackets (even one liners)
 * All switch cases must have brackets
 * All brackets must follow the [Allman](https://en.wikipedia.org/wiki/Indentation_style#Allman_style) style
 
@@ -37,8 +37,8 @@ Pull requests that do not follow the standard may not be accepted.
 * All switches must have a default case
 * No dead code
 * Don't use goto
-* Add yourself to the Credits text file for recognition
 * The console cursor visibility should be false when returning control to the menus
+* Add yourself to the Credits text file for recognition
 
 
 
