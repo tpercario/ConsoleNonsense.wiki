@@ -1,4 +1,4 @@
-This page contains basic information about how to use the IMenu interface and the ArrowedMenu class
+This page contains basic information about how to use the ArrowedMenu, IMenu interface, and the MenuFactory.
 
 ## ArrowedMenu
 This class deals with using up/down arrows and the enter key to select menu options in the console.
@@ -92,3 +92,23 @@ This function should call ArrowedMenu.GetNextMenu() and then process/start any c
 The return should be the next menu to load based on the users input.
 
 <b>Look at one of the menu classes in the source code for examples of how the menus work.<b>
+
+## MenuFactory
+
+The menu  factory is used by the ArrowedMenu class for getting correct IMenu objects.
+
+### GetMenuFromString
+           public static IMenu GetMenuFromString(string menuString)
+
+This function returns the corresponding menu with the given string.
+The default return value is null.
+Parameters:
+* (string) menuString - the string that the function will look up to associate with an IMenu object to return
+
+Example:
+`HomeMenu homeExample = (HomeMenu)MenuFactory.GetMenuFromString("Home");`<br>
+
+Each IMenu class should contain a constant string that represents the string value that is associated with that menu object in the MenuFactory. This constant string should be added to the MenuFactory switch so that it can return any newly added IMenu type.
+
+Example in HomeMenu:
+`public const string HOME_MENU_STRING = "Home";`<br>
