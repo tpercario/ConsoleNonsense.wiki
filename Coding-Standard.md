@@ -20,7 +20,7 @@ Pull requests that do not follow the standard may not be accepted.
 * Class member variables and functions should start with upper case letters followed by camel case (ExampleMember)
 * Local variables should be lower starting camel case (exampleVariable)
 * Constants should be named in all uppercase with words separated by underscore (EXAMPLE_CONST)
-Variable names should be descriptive of what the variable represents (no int giraffe = 0)
+* Variable names should be descriptive of what the variable represents (no int giraffe = 0)
 
 ## Variables
 * Variables should be initialized or set at declaration
